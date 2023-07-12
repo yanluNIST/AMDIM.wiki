@@ -1,0 +1,1 @@
+This project will develop models, methods and best practices for data lifecycle management, data integration, and data fusion in additive manufacturing to facilitate the effective and efficient curation, sharing, processing and use of AM data and enable AM knowledge discovery for process improvement.
